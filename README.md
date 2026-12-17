@@ -3,7 +3,7 @@
 <div align="center">
 
 # The Coder Geek Squad Leader
-**AI & Software Engineering Student | Freelance Dev | AI Trainer & Data Annotator | Open Source Contributor** 
+**AI & Software Engineer | Freelance Dev | AI Response, Prompt & Quality Evaluator | Translation & Multimodal QA | AI Trainer & Data Annotator | Multilingual (FR / EN / ES) | Open Source Contributor** 
 
 <a href="https://linkedin.com/in/soulemane-issifou"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;
 <a href="mailto:lepluscultive@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" /></a>&nbsp;&nbsp;
