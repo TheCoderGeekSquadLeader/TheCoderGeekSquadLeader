@@ -3,7 +3,7 @@
 <div align="center">
 
 # The Coder Geek Squad Leader
-**AI & Software Engineer | Freelance Dev | AI Response, Prompt & Quality Evaluator | Translation & Multimodal QA | AI Trainer & Data Annotator | Multilingual (FR / EN / ES) | Open Source Contributor**
+**AI & Software Engineer | Freelance Dev | AI Response, Prompt & Quality Evaluator | Translation & Multimodal QA | AI Trainer & Data Annotator | Multilingual (FR / EN / ES) | Open Source Contributor** 
 
 <a href="https://linkedin.com/in/soulemane-issifou"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;
 <a href="mailto:lepluscultive@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" /></a>&nbsp;&nbsp;
@@ -18,17 +18,20 @@
 <h3 align="center">About Me</h3>
 
 ```text
-Identity    : The Coder Geek Squad Leader (Soulemane Issifou)
-Education   : Dual Bachelor's (Licence) in AI - ESCEN & ESTIA (expected 2027)
+Identity    : The Coder Geek Squad Leader
+Education   : Bachelor's in AI & Software Engineering
 Interests   : 3D & Motion Enthusiast, Graphic Design Hobbyist, Trivia Buff
-Status      : Available for collaborations, projects, and internship opportunities
+Status      : Available for collaborations, projects, and international opportunities
 ```
 
 <p align="justify">
-Student in Artificial Intelligence and Software Engineering. I am developing practical skills in programming, data analysis, and the design of intelligent systems. Alongside my studies, I work as a freelance developer, contribute to open-source projects, and handle AI data annotation.
-What interests me is where technology meets a real problem and provides a useful solution. Naturally curious and a trivia enthusiast, I am focused on the impact of digital technology on businesses, industry, agriculture, healthcare, and education.
-Beyond core engineering, my background as a graphic design and 3D motion hobbyist allows me to blend technical logic with an eye for visual aesthetics.
-Not merely as an observer, but as someone who wants to actively contribute to these transformations. Available for collaborations, projects, and internship opportunities.
+Through my work as a freelance developer, open-source contributor, and AI model evaluator, I focus on turning complex technical challenges into reliable, real-world tools.
+
+What drives me is where technology meets a concrete problem and delivers measurable value. Naturally curious and analytical, I am particularly focused on how digital and AI technologies transform businesses, industry, agriculture, healthcare, and education.
+
+Beyond core engineering, my background in graphic design and 3D motion allows me to bridge technical logic with visual precision and clean user experience. 
+
+Always looking to build, collaborate, and contribute directly to high-impact projects. Open to freelance contracts, technical collaborations, and remote AI/engineering roles.
 </p>
 
 ---
@@ -45,27 +48,38 @@ Not merely as an observer, but as someone who wants to actively contribute to th
 
 <h3 align="center">Work Experience</h3>
 
-- **AI Trainer & Data Annotator - RemoExperts**
+- **Junior AI & Data Engineer / Junior Software Engineer - Curiosity 9**
+  Building AI-assisted tooling, data pipelines, and web applications. Working across the stack with modern frameworks, focusing on practical AI integration and clean, maintainable code.
+
+- **AI Trainer - T-Maxx International (Freelance)**
+  Evaluating and improving generative AI and speech synthesis models for the French-speaking market. Comparative audio evaluations of synthetic voices against reference recordings, linguistic alignment checks between transcripts and spoken French, strict QC protocols, and precise analytical justifications per score.
+
+- **AI Voice Data Contributor / Freelance AI (French Alignment) - Perit AI (YC F26)**
+  Word-level alignment and audio transcription in French. Synchronizing spoken words and text segments with audio streams, performing quality reviews to eliminate timing offsets, and delivering clean, orthographically compliant datasets.
+
+- **AI Transcription Contributor (Spanish LATAM) / AI Data Annotator - Appen Experts (Freelance)**
+  Transcribing conversational audio in Spanish (LATAM) to improve speech recognition models; labeling and verifying AI training data through the CrowdGen platform while following strict linguistic and quality guidelines.
+
+- **AI Trainer & Data Annotator - micro1 (Freelance)**
+  Evaluating, annotating, and refining data for LLM training and quality benchmarking.
+
+- **AI Trainer & Data Annotator - Turing (Freelance)**
+  Contributing to LLM training pipelines through prompt evaluation, output ranking, and dataset quality control.
+
+- **AI Trainer & Data Annotator - YPAI**
+  Preparing and validating datasets for AI training; evaluating model outputs against accuracy and reasoning criteria.
+
+- **AI Data Annotator - RemoExperts (Freelance)**
   Evaluating, annotating, and refining data to improve machine learning models and LLM outputs against strict accuracy and reasoning criteria.
 
-- **AI Data Annotator - OneForma**
+- **AI Data Annotator - OneForma (Freelance)**
   Executing remote text, audio, and multimodal annotation, transcription, and data validation tasks for external AI training pipelines.
 
-- **AI Data Annotator - CrowdGen (External Client Projects)**
-  Contributing remotely to AI training, transcription, labeling, and dataset verification projects offered by external startups and companies through the platform.
+- **AI Data Annotator - Confidential Clients (Freelance)**
+  Handling sensitive AI training data projects under NDA; annotation, QA, and dataset verification.
 
 - **Open Source Contributor - Independent**
   Collaborating on open-source repositories (including php/web-php and nodejs/nodejs.org): fixing issues, submitting pull requests, and participating in code reviews.
-
-- **Education (Dual Degree) - ESCEN & ESTIA**
-  3rd-year Bachelor's (Licence) in Artificial Intelligence across a dual-degree curriculum between ESCEN and ESTIA (expected graduation August 2027).
-
----
-
-<h3 align="center">Featured Projects</h3>
-
-- **Quizzine: Flutter Mobile App & Backend (Client Project)**
-  Built a Flutter mobile application featuring salons, chat, voice messages, audio and video quiz matches, challenges, tournaments, and push notifications, backed by a Next.js API server on Vercel.
 
 ---
 
@@ -89,7 +103,7 @@ Not merely as an observer, but as someone who wants to actively contribute to th
 <img src="https://img.icons8.com/color/96/power-bi.png" width="48" height="48" alt="Power BI" />
 
 #### Databases & Backend
-<img src="https://skillicons.dev/icons?i=mysql,postgres,php,supabase,mongodb,nodejs&perline=12" alt="Databases & Backend" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,php,supabase,mongodb&perline=12" alt="Databases & Backend" />
 
 #### Tools, IDEs & Infrastructure
 <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,idea,androidstudio,vercel&perline=12" alt="Tools & Infrastructure" />
